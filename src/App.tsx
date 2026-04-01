@@ -401,7 +401,7 @@ const SaveTheDate = () => {
   return (
     <section id="save-the-date" ref={ref} className="py-24 md:py-32 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div className="flex flex-col-reverse lg:grid lg:grid-cols-2 gap-16 items-center">
           <motion.div 
             style={{ scale, opacity, rotate }}
             className="relative aspect-[3/4] rounded-[40px] overflow-hidden shadow-2xl"
@@ -577,7 +577,7 @@ export default function App() {
       <Navbar />
 
       {/* Hero Section */}
-      <section id="hero" className="relative h-screen flex items-center justify-center overflow-hidden">
+      <section id="hero" className="relative h-screen flex items-start md:items-center justify-center pt-32 md:pt-0 overflow-hidden">
         {/* Decorative Elements */}
         <div className="absolute inset-0 z-10 pointer-events-none">
           <FloatingHeart delay={0} className="absolute top-[20%] left-[15%]" />
